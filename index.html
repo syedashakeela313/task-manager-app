@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Task Manager</h1>
+
+    <div class="top-area">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="filters">
+        <button onclick="setFilter('all')" id="allBtn">All</button>
+        <button onclick="setFilter('active')" id="activeBtn">Active</button>
+        <button onclick="setFilter('completed')" id="completedBtn">Completed</button>
+
+        <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchTask()">
+    </div>
+
+    <div class="sorting">
+        <button onclick="sortTasks()">Sort by Date</button>
+        <p id="taskCounter">0 Tasks</p>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

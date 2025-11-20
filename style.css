@@ -1,0 +1,139 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: #eef2f7;
+    padding: 20px;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+    color: #2f3d4a;
+}
+
+.top-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.top-area input {
+    flex: 1;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #cdd3dd;
+    border-radius: 8px;
+}
+
+.top-area button {
+    padding: 10px 20px;
+    background: #4a77ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.top-area button:hover {
+    background: #3b5fe0;
+}
+
+.filters,
+.sorting {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    background: white;
+    border: 1px solid #cdd3dd;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filters button:hover {
+    background: #dfe6f1;
+}
+
+.filters input {
+    flex: 2;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cdd3dd;
+}
+
+.sorting button {
+    padding: 10px;
+    background: #4a77ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.sorting button:hover {
+    background: #3b5fe0;
+}
+
+#taskCounter {
+    font-size: 15px;
+    color: #45505c;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+li button {
+    margin-left: 10px;
+    background: #ff4a4a;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+li button:hover {
+    background: #d93b3b;
+}
+
+li button:nth-child(2) {
+    background: #3ab06f;
+}
+
+li button:nth-child(2):hover {
+    background: #2e8d59;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
